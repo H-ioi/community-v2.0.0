@@ -1,0 +1,22 @@
+export default {
+  courseSchedule: '课程规划',
+  lessons: '节课',
+  today: '今日',
+  mon: '周一',
+  tue: '周二',
+  wed: '周三',
+  thu: '周四',
+  fri: '周五',
+  sat: '周六',
+  sun: '周日',
+  section: '第 {index} 节',
+  noCourses: '当天暂无课程',
+  loadError: '课程表加载失败',
+  retry: '重试',
+  confirm: '确定',
+  cancel: '取消',
+  confirmSend: '确定发送留言给老师吗？',
+  sendSuccess: '发送成功',
+  sendError: '发送失败',
+  invalidCourse: '课程信息无效'
+}

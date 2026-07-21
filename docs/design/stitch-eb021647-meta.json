@@ -1,0 +1,28 @@
+﻿{
+    "id":  1,
+    "jsonrpc":  "2.0",
+    "result":  {
+                   "content":  [
+                                   {
+                                       "text":  "{\"name\":\"projects/3328138319215835803/screens/eb02164795e541b99e6fda24a2ed413d\",\"title\":\"放行条记录 - 主题更新版\",\"screenshot\":{\"name\":\"projects/3328138319215835803/files/5537837835561975178\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLt9PMirS9DN_uLsbzjo--loMrVzLrRk8tdlMremZ7YRBswgjtshunKpMqKptUwxzPNGXdKriOOTw7s7coHCjOipVcydlqvUMvW5oW77wbUEGIVR78pSREeQ6-Am4ic87Y1sZ_z1ntFTrtnYaQCRm2mCmjIIqFkz6y9c13BUVKh8Kf_CVdwDSRalPsMPu6JCWcC4yeUKDW32crNpCLe-vXevOPcWTxtQQ6X3D-vTiEL9u46oWFc5B8kwGgc\"},\"htmlCode\":{\"name\":\"projects/3328138319215835803/files/12059317003402641842\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzAwMDY1NzE1MmIwMGQwMTkwMmE5YWY3Mjg5MGQzYjk0EgsSBxDJp6ql_hAYAZIBIwoKcHJvamVjdF9pZBIVQhMzMzI4MTM4MzE5MjE1ODM1ODAz\u0026filename=\u0026opi=89354086\",\"mimeType\":\"text/html\"},\"width\":\"780\",\"height\":\"1768\",\"deviceType\":\"MOBILE\"}",
+                                       "type":  "text"
+                                   }
+                               ],
+                   "structuredContent":  {
+                                             "deviceType":  "MOBILE",
+                                             "height":  "1768",
+                                             "htmlCode":  {
+                                                              "downloadUrl":  "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzAwMDY1NzE1MmIwMGQwMTkwMmE5YWY3Mjg5MGQzYjk0EgsSBxDJp6ql_hAYAZIBIwoKcHJvamVjdF9pZBIVQhMzMzI4MTM4MzE5MjE1ODM1ODAz\u0026filename=\u0026opi=89354086",
+                                                              "mimeType":  "text/html",
+                                                              "name":  "projects/3328138319215835803/files/12059317003402641842"
+                                                          },
+                                             "name":  "projects/3328138319215835803/screens/eb02164795e541b99e6fda24a2ed413d",
+                                             "screenshot":  {
+                                                                "downloadUrl":  "https://lh3.googleusercontent.com/aida/AP1WRLt9PMirS9DN_uLsbzjo--loMrVzLrRk8tdlMremZ7YRBswgjtshunKpMqKptUwxzPNGXdKriOOTw7s7coHCjOipVcydlqvUMvW5oW77wbUEGIVR78pSREeQ6-Am4ic87Y1sZ_z1ntFTrtnYaQCRm2mCmjIIqFkz6y9c13BUVKh8Kf_CVdwDSRalPsMPu6JCWcC4yeUKDW32crNpCLe-vXevOPcWTxtQQ6X3D-vTiEL9u46oWFc5B8kwGgc",
+                                                                "name":  "projects/3328138319215835803/files/5537837835561975178"
+                                                            },
+                                             "title":  "放行条记录 - 主题更新版",
+                                             "width":  "780"
+                                         }
+               }
+}

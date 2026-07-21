@@ -1,0 +1,48 @@
+# --- 本地-only（不入库，仅本机保留）---
+old/
+
+# --- 依赖 ---
+node_modules/
+
+# --- uni-app / Vite 构建产物 ---
+dist/
+unpackage/
+
+
+# --- 日志 ---
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- 编辑器 / IDE ---
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- 系统文件 ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- TypeScript ---
+*.tsbuildinfo
+
+# --- 测试覆盖率 ---
+coverage/
+
+# --- 微信小程序私有配置（含 appid 等）---
+project.private.config.json
+
+# --- 本地调试缓存 ---
+.cache/
+.temp/
+.tmp/

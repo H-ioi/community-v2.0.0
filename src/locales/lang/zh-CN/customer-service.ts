@@ -1,0 +1,21 @@
+export default {
+  title: '客服',
+  pageTitle: '消息中心',
+  customerService: '客服',
+  lookingForHelp: '寻找客服帮助',
+  contactCustomerService: '联系在线客服',
+  noService: '目前没有客服',
+  tryAgainLater: '请稍后再试',
+  serveYou: '为你服务',
+  offline: '已离线',
+  offlineRelink: '已离线，正在为你重新分配客服',
+  networkError: '网络异常，请稍后重试',
+  send: '发送',
+  inputPlaceholder: '请输入消息',
+  loadError: '客服连接失败',
+  retry: '重试',
+  wxProfileRequired: '需要授权微信昵称后才能使用客服',
+  imageUploadFailed: '图片上传失败',
+  emptyTitle: '暂无消息',
+  emptyDescription: '发送消息开始与客服沟通'
+}

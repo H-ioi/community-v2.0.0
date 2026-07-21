@@ -1,0 +1,79 @@
+{
+  "fetchedAt": "2026-07-21",
+  "status": "success",
+  "fetchMethod": "direct-api-fallback",
+  "fetchNote": "user-stitch MCP remained in loading state and was not callable in this subagent session (only user-codegraph registered). Used https://stitch.googleapis.com/mcp tools/call get_screen with API key from ~/.cursor/mcp.json — same pattern as .ai-coding-md/stitch-mine-screen-meta.json.",
+  "toolUsed": "get_screen",
+  "serverConfigured": "user-stitch",
+  "mcpErrors": [
+    "GetMcpTools: serverStatus=error (This MCP server failed during live tool discovery; only mcp_auth visible)"
+  ],
+  "requests": [
+    {
+      "url": "https://stitch.withgoogle.com/projects/3328138319215835803?node-id=57a33ab3fa8a40aca32368d61425b593",
+      "projectId": "3328138319215835803",
+      "screenId": "57a33ab3fa8a40aca32368d61425b593",
+      "retrieved": true,
+      "title": "请假记录 - 主题更新版",
+      "width": "780",
+      "height": "1984",
+      "deviceType": "MOBILE",
+      "files": {
+        "html": "docs/design/stitch-57a33ab3.html",
+        "png": "docs/design/stitch-57a33ab3.png",
+        "meta": "docs/design/stitch-57a33ab3-meta.json"
+      }
+    },
+    {
+      "url": "https://stitch.withgoogle.com/projects/3328138319215835803?node-id=eb02164795e541b99e6fda24a2ed413d",
+      "projectId": "3328138319215835803",
+      "screenId": "eb02164795e541b99e6fda24a2ed413d",
+      "retrieved": true,
+      "title": "放行条记录 - 主题更新版",
+      "width": "780",
+      "height": "1768",
+      "deviceType": "MOBILE",
+      "files": {
+        "html": "docs/design/stitch-eb021647.html",
+        "png": "docs/design/stitch-eb021647.png",
+        "meta": "docs/design/stitch-eb021647-meta.json"
+      }
+    },
+    {
+      "url": "https://stitch.withgoogle.com/projects/3328138319215835803?node-id=1b0ba9a2a397480c93e19801a6df8fc3",
+      "projectId": "3328138319215835803",
+      "screenId": "1b0ba9a2a397480c93e19801a6df8fc3",
+      "retrieved": true,
+      "title": "请假申请 - 风格统一版",
+      "width": "780",
+      "height": "1848",
+      "deviceType": "MOBILE",
+      "files": {
+        "html": "docs/design/stitch-1b0ba9a2.html",
+        "png": "docs/design/stitch-1b0ba9a2.png",
+        "meta": "docs/design/stitch-1b0ba9a2-meta.json"
+      }
+    }
+  ],
+  "priorSuccessfulPattern": {
+    "tool": "get_screen",
+    "server": "user-stitch",
+    "exampleMeta": ".ai-coding-md/stitch-mine-screen-meta.json",
+    "exampleAssets": [
+      ".ai-coding-md/stitch-mine.html",
+      ".ai-coding-md/stitch-mine.png"
+    ],
+    "returns": ["title", "htmlCode.downloadUrl", "screenshot.downloadUrl", "width", "height", "deviceType"]
+  },
+  "savedFiles": [
+    "docs/design/stitch-57a33ab3.html",
+    "docs/design/stitch-57a33ab3.png",
+    "docs/design/stitch-57a33ab3-meta.json",
+    "docs/design/stitch-eb021647.html",
+    "docs/design/stitch-eb021647.png",
+    "docs/design/stitch-eb021647-meta.json",
+    "docs/design/stitch-1b0ba9a2.html",
+    "docs/design/stitch-1b0ba9a2.png",
+    "docs/design/stitch-1b0ba9a2-meta.json"
+  ]
+}

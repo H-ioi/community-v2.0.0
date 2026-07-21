@@ -1,0 +1,772 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "爱莎国际教育",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/school/index",
+      "style": {
+        "navigationBarTitleText": "校园动态"
+      }
+    },
+    {
+      "path": "pages/campus-activities/index",
+      "style": {
+        "navigationBarTitleText": "校园活动",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "backgroundColor": "#2A3F54"
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "pages/activity",
+      "pages": [
+        {
+          "path": "detail",
+          "style": {
+            "navigationBarTitleText": "活动详情"
+          }
+        },
+        {
+          "path": "order",
+          "style": {
+            "navigationBarTitleText": "确认订单"
+          }
+        },
+        {
+          "path": "sign-up-results",
+          "style": {
+            "navigationBarTitleText": "报名结果",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "checkin",
+          "style": {
+            "navigationBarTitleText": "签到",
+            "navigationStyle": "custom",
+            "backgroundColor": "#2A3F54"
+          }
+        },
+        {
+          "path": "leave-comments",
+          "style": {
+            "navigationBarTitleText": "活动留言",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "program-voting",
+          "style": {
+            "navigationBarTitleText": "节目投票",
+            "navigationStyle": "custom",
+            "backgroundColor": "#2a3f54"
+          }
+        },
+        {
+          "path": "activity-feedback",
+          "style": {
+            "navigationBarTitleText": "活动评价",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F5F7FB"
+          }
+        },
+        {
+          "path": "student-management-list",
+          "style": {
+            "navigationBarTitleText": "选择学生",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "student-management-item",
+          "style": {
+            "navigationBarTitleText": "学生信息",
+            "navigationStyle": "custom"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/auth",
+      "pages": [
+        {
+          "path": "login",
+          "style": {
+            "navigationBarTitleText": "登录"
+          }
+        },
+        {
+          "path": "register",
+          "style": {
+            "navigationBarTitleText": "注册"
+          }
+        },
+        {
+          "path": "register-success",
+          "style": {
+            "navigationBarTitleText": "注册成功"
+          }
+        },
+        {
+          "path": "add-student",
+          "style": {
+            "navigationBarTitleText": "绑定学生",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F5F5F5"
+          }
+        },
+        {
+          "path": "retrieve-password",
+          "style": {
+            "navigationBarTitleText": "找回密码"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/mine-sub",
+      "pages": [
+        {
+          "path": "my-registration",
+          "style": {
+            "navigationBarTitleText": "我的报名",
+            "backgroundColor": "#F4F5F7"
+          }
+        },
+        {
+          "path": "registration-detail",
+          "style": {
+            "navigationBarTitleText": "报名详情",
+            "navigationStyle": "custom",
+            "backgroundColor": "#2F4358"
+          }
+        },
+        {
+          "path": "setting",
+          "style": {
+            "navigationBarTitleText": "账号设置",
+            "backgroundColor": "#1F3041"
+          }
+        },
+        {
+          "path": "change-email",
+          "style": {
+            "navigationBarTitleText": "修改邮箱",
+            "backgroundColor": "#FFFFFF"
+          }
+        },
+        {
+          "path": "change-number",
+          "style": {
+            "navigationBarTitleText": "修改手机号",
+            "backgroundColor": "#FFFFFF"
+          }
+        },
+        {
+          "path": "profile",
+          "style": {
+            "navigationBarTitleText": "个人资料",
+            "backgroundColor": "#F5F7FB"
+          }
+        },
+        {
+          "path": "my-message-board",
+          "style": {
+            "navigationBarTitleText": "",
+            "navigationStyle": "custom",
+            "backgroundColor": "#FFFFFF"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/profile",
+      "pages": [
+        {
+          "path": "userinfo",
+          "style": {
+            "navigationBarTitleText": "个人信息",
+            "navigationStyle": "custom",
+            "backgroundColor": "#2A3F54"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/family-member",
+      "pages": [
+        {
+          "path": "list",
+          "style": {
+            "navigationBarTitleText": "家庭成员",
+            "navigationStyle": "custom",
+            "backgroundColor": "#2A3F54"
+          }
+        },
+        {
+          "path": "add",
+          "style": {
+            "navigationBarTitleText": "添加家庭成员",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "edit",
+          "style": {
+            "navigationBarTitleText": "编辑家庭成员",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "student",
+          "style": {
+            "navigationBarTitleText": "绑定学生",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/message",
+      "pages": [
+        {
+          "path": "index",
+          "style": {
+            "navigationBarTitleText": "",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F7F7F7"
+          }
+        },
+        {
+          "path": "customer-service",
+          "style": {
+            "navigationBarTitleText": "",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F0F1F3"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/article",
+      "pages": [
+        {
+          "path": "document",
+          "style": {
+            "navigationBarTitleText": "",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "newdocument",
+          "style": {
+            "navigationBarTitleText": "",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "newwebView",
+          "style": {
+            "navigationBarTitleText": "",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "discussion",
+          "style": {
+            "navigationBarTitleText": "",
+            "navigationStyle": "custom"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/grade",
+      "pages": [
+        {
+          "path": "changestudent",
+          "style": {
+            "navigationBarTitleText": "切换学生",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "gradelist",
+          "style": {
+            "navigationBarTitleText": "成绩单",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "gradedetail",
+          "style": {
+            "navigationBarTitleText": "成绩报告",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "gradingscale",
+          "style": {
+            "navigationBarTitleText": "成绩等级",
+            "navigationStyle": "custom",
+            "backgroundColor": "#FFFFFF"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/student",
+      "pages": [
+        {
+          "path": "clinic/index",
+          "style": {
+            "navigationBarTitleText": "校园医务室",
+            "navigationStyle": "custom",
+            "onReachBottomDistance": 50
+          }
+        },
+        {
+          "path": "clinic/base/info",
+          "style": {
+            "navigationBarTitleText": "基础医疗信息",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "clinic/base/allergyinfo",
+          "style": {
+            "navigationBarTitleText": "基础信息及过敏源",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "clinic/base/sicknessinfo",
+          "style": {
+            "navigationBarTitleText": "疾病及定期服用药物",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "clinic/base/sicknessdetail",
+          "style": {
+            "navigationBarTitleText": "体检、疫苗及特殊证明",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "clinic/base/annualreport",
+          "style": {
+            "navigationBarTitleText": "年度体检报告",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "clinic/report/type/index",
+          "style": {
+            "navigationBarTitleText": "健康上报",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "clinic/report/info/healthreport",
+          "style": {
+            "navigationBarTitleText": "健康上报",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "clinic/report/info/detail",
+          "style": {
+            "navigationBarTitleText": "详情描述",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "clinic/report/medication/index",
+          "style": {
+            "navigationBarTitleText": "用药详情",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "clinic/report/sign/index",
+          "style": {
+            "navigationBarTitleText": "在校用药知情同意",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "clinic/report/sign/detail",
+          "style": {
+            "navigationBarTitleText": "在校用药知情同意",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "clinic/report_result",
+          "style": {
+            "navigationBarTitleText": "报告结果",
+            "navigationStyle": "custom",
+            "backgroundColor": "#FFFFFF"
+          }
+        },
+        {
+          "path": "medical/list",
+          "style": {
+            "navigationBarTitleText": "规章制度",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "medical/detail",
+          "style": {
+            "navigationBarTitleText": "规章制度",
+            "navigationStyle": "custom",
+            "backgroundColor": "#FCFCFC"
+          }
+        },
+        {
+          "path": "timetable/index",
+          "style": {
+            "navigationBarTitleText": "课程表",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F7F7F7"
+          }
+        },
+        {
+          "path": "timetable/contactteacher",
+          "style": {
+            "navigationBarTitleText": "联系老师",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "attendance/index",
+          "style": {
+            "navigationBarTitleText": "考勤统计",
+            "navigationStyle": "custom",
+            "onReachBottomDistance": 50,
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "attendance/leave",
+          "style": {
+            "navigationBarTitleText": "请假申请",
+            "navigationStyle": "custom",
+            "backgroundColor": "#FFFFFF"
+          }
+        },
+        {
+          "path": "attendance/detail",
+          "style": {
+            "navigationBarTitleText": "出入记录详情",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "attendance/leavel-detail",
+          "style": {
+            "navigationBarTitleText": "请假详情",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "attendance/pass-detail",
+          "style": {
+            "navigationBarTitleText": "放行条详情",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "attendance/cancel-leave",
+          "style": {
+            "navigationBarTitleText": "撤销请假",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "schoolBus/index",
+          "style": {
+            "navigationBarTitleText": "校巴",
+            "navigationStyle": "custom",
+            "enablePullDownRefresh": true,
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "schoolBus/apply",
+          "style": {
+            "navigationBarTitleText": "校车申请",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB",
+            "pageOrientation": "auto",
+            "disableScroll": true
+          }
+        },
+        {
+          "path": "schoolBus/orderdetail",
+          "style": {
+            "navigationBarTitleText": "订单详情",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "schoolBus/edit",
+          "style": {
+            "navigationBarTitleText": "修改申请",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB",
+            "pageOrientation": "auto"
+          }
+        },
+        {
+          "path": "schoolBus/bus",
+          "style": {
+            "navigationBarTitleText": "线路详情",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "schoolBus/registration_result",
+          "style": {
+            "navigationBarTitleText": "申请结果",
+            "navigationStyle": "custom",
+            "backgroundColor": "#FFFFFF"
+          }
+        },
+        {
+          "path": "schoolBus/readyOnly",
+          "style": {
+            "navigationBarTitleText": "申请详情",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "catering/index",
+          "style": {
+            "navigationBarTitleText": "餐点",
+            "navigationStyle": "custom",
+            "onReachBottomDistance": 50,
+            "backgroundColor": "#FFFFFF"
+          }
+        },
+        {
+          "path": "catering/weeklymenu",
+          "style": {
+            "navigationBarTitleText": "一周餐饮",
+            "navigationStyle": "custom",
+            "backgroundColor": "#FFFFFF"
+          }
+        },
+        {
+          "path": "boarding/index",
+          "style": {
+            "navigationBarTitleText": "宿舍考勤",
+            "navigationStyle": "custom",
+            "onReachBottomDistance": 50,
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "boarding/apply",
+          "style": {
+            "navigationBarTitleText": "申请接送",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "boarding/detail",
+          "style": {
+            "navigationBarTitleText": "接送详情",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "principalcolumn/list",
+          "style": {
+            "navigationBarTitleText": "校长专栏",
+            "navigationStyle": "custom",
+            "backgroundColor": "#FCFCFC"
+          }
+        },
+        {
+          "path": "principalcolumn/detail",
+          "style": {
+            "navigationBarTitleText": "专栏详情",
+            "navigationStyle": "custom",
+            "backgroundColor": "#FCFCFC"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/appointment",
+      "pages": [
+        {
+          "path": "home",
+          "style": {
+            "navigationBarTitleText": "预约"
+          }
+        },
+        {
+          "path": "visit/campus",
+          "style": {
+            "navigationBarTitleText": "选择学校"
+          }
+        },
+        {
+          "path": "visit/science-city",
+          "style": {
+            "navigationBarTitleText": "预约申请",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F6F6"
+          }
+        },
+        {
+          "path": "appointmentHistory",
+          "style": {
+            "navigationBarTitleText": "预约访校",
+            "navigationStyle": "custom",
+            "backgroundColor": "#2A3F54"
+          }
+        },
+        {
+          "path": "visit/visit_details",
+          "style": {
+            "navigationBarTitleText": "预约详情",
+            "navigationStyle": "custom",
+            "backgroundColor": "#2A3F54"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/common",
+      "pages": [
+        {
+          "path": "web-view",
+          "style": {
+            "navigationBarTitleText": ""
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/payment",
+      "pages": [
+        {
+          "path": "payment",
+          "style": {
+            "navigationBarTitleText": "支付",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F8F8F8"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/qrcode-scen",
+      "pages": [
+        {
+          "path": "index",
+          "style": {
+            "navigationBarTitleText": "员工扫码",
+            "navigationStyle": "custom",
+            "backgroundColor": "#2A3F54"
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/taidiorder",
+      "pages": [
+        {
+          "path": "list",
+          "style": {
+            "navigationBarTitleText": "缴费记录",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        },
+        {
+          "path": "detail",
+          "style": {
+            "navigationBarTitleText": "缴费详情",
+            "navigationStyle": "custom",
+            "backgroundColor": "#F6F7FB"
+          }
+        }
+      ]
+    }
+  ],
+  "tabBar": {
+    "custom": true,
+    "color": "#757575",
+    "selectedColor": "#A58F7E",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/school/index",
+        "text": "校园动态"
+      },
+      {
+        "pagePath": "pages/campus-activities/index",
+        "text": "校园活动"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationStyle": "custom",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "customer-mobile",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  }
+}

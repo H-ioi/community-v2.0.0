@@ -1,0 +1,15 @@
+@use './styles/common/motion.scss';
+@use './styles/common/iconfont.scss';
+
+.app-page {
+  box-sizing: border-box;
+  min-height: 100vh;
+  padding-bottom: calc(120rpx + env(safe-area-inset-bottom));
+  background: #f7f8fa;
+}
+
+.app-card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+}

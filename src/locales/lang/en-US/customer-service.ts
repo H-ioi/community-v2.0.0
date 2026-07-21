@@ -1,0 +1,21 @@
+export default {
+  title: 'Customer Service',
+  pageTitle: 'Messages',
+  customerService: 'Customer Service',
+  lookingForHelp: 'Looking for customer service help',
+  contactCustomerService: 'Contact online support',
+  noService: 'There is no customer service at present',
+  tryAgainLater: 'please try again later',
+  serveYou: ' is serving you',
+  offline: ' is offline',
+  offlineRelink: ' is offline and is reassigning customer service for you',
+  networkError: 'Network error, please try again later',
+  send: 'Send',
+  inputPlaceholder: 'Type a message',
+  loadError: 'Failed to connect to customer service',
+  retry: 'Retry',
+  wxProfileRequired: 'WeChat profile authorization is required for customer service',
+  imageUploadFailed: 'Image upload failed',
+  emptyTitle: 'No messages yet',
+  emptyDescription: 'Send a message to start chatting with support'
+}

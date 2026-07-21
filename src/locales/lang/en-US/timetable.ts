@@ -1,0 +1,22 @@
+export default {
+  courseSchedule: 'Course Schedule',
+  lessons: 'lessons',
+  today: 'Today',
+  mon: 'Mon',
+  tue: 'Tue',
+  wed: 'Wed',
+  thu: 'Thu',
+  fri: 'Fri',
+  sat: 'Sat',
+  sun: 'Sun',
+  section: 'Section {index}',
+  noCourses: 'No classes for this day',
+  loadError: 'Failed to load timetable',
+  retry: 'Retry',
+  confirm: 'Confirm',
+  cancel: 'Cancel',
+  confirmSend: 'Send this message to the teacher?',
+  sendSuccess: 'Message sent',
+  sendError: 'Failed to send message',
+  invalidCourse: 'Invalid course information'
+}

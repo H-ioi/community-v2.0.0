@@ -1,0 +1,244 @@
+/**
+ * 全局动效：入场、列表交错、按压反馈、骨架 shimmer。
+ * token 见 uni.scss；小程序/H5 均走 CSS transition，不依赖原生页间转场。
+ */
+@use '../../uni.scss' as *;
+
+@keyframes motion-shimmer {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+.motion-enter-fade {
+  opacity: 0;
+  transition: opacity $motion-duration-base $motion-ease-out;
+
+  &.motion-enter-active {
+    opacity: 1;
+  }
+}
+
+.motion-enter-slide-up {
+  opacity: 0;
+  transform: translateY($motion-distance-md);
+  transition:
+    opacity $motion-duration-base $motion-ease-out,
+    transform $motion-duration-base $motion-ease-out;
+
+  &.motion-enter-active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.motion-enter-slide-right {
+  opacity: 0;
+  transform: translateX($motion-distance-md);
+  transition:
+    opacity $motion-duration-base $motion-ease-out,
+    transform $motion-duration-base $motion-ease-out;
+
+  &.motion-enter-active {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.motion-enter-slide-left {
+  opacity: 0;
+  transform: translateX(-$motion-distance-md);
+  transition:
+    opacity $motion-duration-base $motion-ease-out,
+    transform $motion-duration-base $motion-ease-out;
+
+  &.motion-enter-active {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.motion-enter-slide-down {
+  opacity: 0;
+  transform: translateY(-$motion-distance-md);
+  transition:
+    opacity $motion-duration-base $motion-ease-out,
+    transform $motion-duration-base $motion-ease-out;
+
+  &.motion-enter-active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.motion-enter-scale {
+  opacity: 0;
+  transform: scale(0.96);
+  transition:
+    opacity $motion-duration-fast $motion-ease-out,
+    transform $motion-duration-base $motion-ease-spring;
+
+  &.motion-enter-active {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.motion-list-stagger {
+  > view,
+  > .motion-list-item {
+    opacity: 0;
+    transform: translateY($motion-distance-sm);
+    transition:
+      opacity $motion-duration-base $motion-ease-out,
+      transform $motion-duration-base $motion-ease-out;
+  }
+
+  &.motion-enter-active {
+    > view,
+    > .motion-list-item {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @for $i from 1 through 10 {
+      > view:nth-child(#{$i}),
+      > .motion-list-item:nth-child(#{$i}) {
+        transition-delay: #{($i - 1) * 40}ms;
+      }
+    }
+  }
+}
+
+.motion-pressable {
+  transition: transform $motion-duration-instant $motion-ease-out;
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.motion-tab-icon {
+  transition: transform $motion-duration-fast $motion-ease-spring;
+}
+
+.motion-tab-icon--active {
+  transform: scale(1.06);
+}
+
+.motion-shimmer {
+  animation: motion-shimmer $motion-duration-skeleton ease-in-out infinite;
+}
+
+.motion-overlay-fade {
+  opacity: 0;
+  transition: opacity $motion-duration-base $motion-ease-out;
+
+  &.motion-overlay-active {
+    opacity: 1;
+  }
+}
+
+.motion-sheet-up {
+  transform: translateY(100%);
+  transition: transform $motion-duration-base $motion-ease-out;
+
+  &.motion-overlay-active {
+    transform: translateY(0);
+  }
+}
+
+.motion-dialog-enter {
+  opacity: 0;
+  transform: scale(0.96) translateY($motion-distance-md);
+  transition:
+    opacity $motion-duration-fast $motion-ease-out,
+    transform $motion-duration-base $motion-ease-spring;
+
+  &.motion-overlay-active {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.motion-panel-down {
+  opacity: 0;
+  transform: translateY(-$motion-distance-sm);
+  transition:
+    opacity $motion-duration-base $motion-ease-out,
+    transform $motion-duration-base $motion-ease-out;
+
+  &.motion-overlay-active {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.motion-chip {
+  transition:
+    color $motion-duration-fast $motion-ease-out,
+    background $motion-duration-fast $motion-ease-out,
+    border-color $motion-duration-fast $motion-ease-out;
+}
+
+.motion-tab-indicator {
+  transition:
+    transform $motion-duration-fast $motion-ease-out,
+    width $motion-duration-fast $motion-ease-out;
+}
+
+.motion-panel-fade {
+  opacity: 0;
+  transition: opacity $motion-duration-fast $motion-ease-out;
+
+  &.motion-overlay-active {
+    opacity: 1;
+  }
+}
+
+@keyframes motion-badge-pop {
+  0% {
+    transform: scale(0);
+  }
+
+  70% {
+    transform: scale(1.2);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.motion-badge-pop {
+  animation: motion-badge-pop $motion-duration-fast $motion-ease-spring;
+}
+
+.motion-label-transition {
+  transition: color $motion-duration-fast $motion-ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [class*='motion-enter-'],
+  [class*='motion-overlay-'],
+  [class*='motion-sheet-'],
+  [class*='motion-dialog-'],
+  [class*='motion-panel-'],
+  .motion-chip,
+  .motion-tab-indicator,
+  .motion-list-stagger,
+  .motion-pressable,
+  .motion-tab-icon,
+  .motion-shimmer,
+  .motion-badge-pop {
+    transition: none !important;
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

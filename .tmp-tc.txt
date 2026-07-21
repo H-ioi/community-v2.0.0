@@ -1,0 +1,56 @@
+﻿
+> isa@0.0.0 type-check
+> vue-tsc --noEmit
+
+src/api/modules/school-bus.ts(167,16): error TS1005: ',' expected.
+src/api/modules/school-bus.ts(167,29): error TS1005: ',' expected.
+src/api/modules/school-bus.ts(167,31): error TS1005: ',' expected.
+src/api/modules/school-bus.ts(168,16): error TS1005: ':' expected.
+src/api/modules/school-bus.ts(168,24): error TS1003: Identifier expected.
+src/api/modules/school-bus.ts(168,25): error TS1005: ':' expected.
+src/api/modules/school-bus.ts(168,36): error TS1003: Identifier expected.
+src/api/modules/school-bus.ts(168,40): error TS1005: ':' expected.
+src/api/modules/school-bus.ts(168,51): error TS1005: ',' expected.
+src/api/modules/school-bus.ts(168,55): error TS1005: ':' expected.
+src/api/modules/school-bus.ts(170,7): error TS1005: ',' expected.
+src/api/modules/school-bus.ts(170,14): error TS1005: ':' expected.
+src/api/modules/school-bus.ts(172,3): error TS1128: Declaration or statement expected.
+src/api/modules/school-bus.ts(172,4): error TS1128: Declaration or statement expected.
+src/api/modules/school-bus.ts(176,9): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(177,8): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(177,25): error TS1003: Identifier expected.
+src/api/modules/school-bus.ts(196,4): error TS1128: Declaration or statement expected.
+src/api/modules/school-bus.ts(200,9): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(201,9): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(201,26): error TS1003: Identifier expected.
+src/api/modules/school-bus.ts(221,4): error TS1128: Declaration or statement expected.
+src/api/modules/school-bus.ts(225,9): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(226,8): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(226,25): error TS1003: Identifier expected.
+src/api/modules/school-bus.ts(243,4): error TS1128: Declaration or statement expected.
+src/api/modules/school-bus.ts(247,9): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(248,8): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(248,25): error TS1003: Identifier expected.
+src/api/modules/school-bus.ts(268,4): error TS1128: Declaration or statement expected.
+src/api/modules/school-bus.ts(272,9): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(273,8): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(273,25): error TS1003: Identifier expected.
+src/api/modules/school-bus.ts(293,4): error TS1128: Declaration or statement expected.
+src/api/modules/school-bus.ts(297,9): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(298,8): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(298,25): error TS1003: Identifier expected.
+src/api/modules/school-bus.ts(318,4): error TS1128: Declaration or statement expected.
+src/api/modules/school-bus.ts(322,9): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(323,9): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(323,26): error TS1003: Identifier expected.
+src/api/modules/school-bus.ts(341,4): error TS1128: Declaration or statement expected.
+src/api/modules/school-bus.ts(345,9): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(346,8): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(346,25): error TS1003: Identifier expected.
+src/api/modules/school-bus.ts(369,4): error TS1128: Declaration or statement expected.
+src/api/modules/school-bus.ts(373,9): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(374,9): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(374,26): error TS1003: Identifier expected.
+src/api/modules/school-bus.ts(394,4): error TS1128: Declaration or statement expected.
+src/api/modules/school-bus.ts(398,9): error TS1005: ';' expected.
+src/api/modules/school-bus.ts(400,1): error TS1128: Declaration or statement expected.

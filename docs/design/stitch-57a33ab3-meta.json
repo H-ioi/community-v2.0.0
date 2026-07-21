@@ -1,0 +1,28 @@
+﻿{
+    "id":  1,
+    "jsonrpc":  "2.0",
+    "result":  {
+                   "content":  [
+                                   {
+                                       "text":  "{\"name\":\"projects/3328138319215835803/screens/57a33ab3fa8a40aca32368d61425b593\",\"title\":\"请假记录 - 主题更新版\",\"screenshot\":{\"name\":\"projects/3328138319215835803/files/8655595988265501338\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLuvkTzTq-cRGnVKYolg7kYKv0PzKmk4qQSlp9meP5v9ENYyfZQ_z06IBsm-BBZeI-HMsTmLeoYrd7tC8EU-62JWokomkTPh5m_QsHa6bEQrXPcBbGsOZfrfp3QBpOQ6V8lDYWC2Ny8yFuxKU_jBybC-cx3V7AiAxqrGnKoOCZza1snYBnudajVWQfpewRuQrvOk3DKCTJ-b-TuB5D4YljumoRqpFUGHZ3BosJPOIBsO9ST9Mr2RBj0er5s\"},\"htmlCode\":{\"name\":\"projects/3328138319215835803/files/1149953629754646691\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzAwMDY1NzE1MmFiYmY3MWYwMWE2MDFlY2I3MTg2YTdkEgsSBxDJp6ql_hAYAZIBIwoKcHJvamVjdF9pZBIVQhMzMzI4MTM4MzE5MjE1ODM1ODAz\u0026filename=\u0026opi=89354086\",\"mimeType\":\"text/html\"},\"width\":\"780\",\"height\":\"1984\",\"deviceType\":\"MOBILE\"}",
+                                       "type":  "text"
+                                   }
+                               ],
+                   "structuredContent":  {
+                                             "deviceType":  "MOBILE",
+                                             "height":  "1984",
+                                             "htmlCode":  {
+                                                              "downloadUrl":  "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzAwMDY1NzE1MmFiYmY3MWYwMWE2MDFlY2I3MTg2YTdkEgsSBxDJp6ql_hAYAZIBIwoKcHJvamVjdF9pZBIVQhMzMzI4MTM4MzE5MjE1ODM1ODAz\u0026filename=\u0026opi=89354086",
+                                                              "mimeType":  "text/html",
+                                                              "name":  "projects/3328138319215835803/files/1149953629754646691"
+                                                          },
+                                             "name":  "projects/3328138319215835803/screens/57a33ab3fa8a40aca32368d61425b593",
+                                             "screenshot":  {
+                                                                "downloadUrl":  "https://lh3.googleusercontent.com/aida/AP1WRLuvkTzTq-cRGnVKYolg7kYKv0PzKmk4qQSlp9meP5v9ENYyfZQ_z06IBsm-BBZeI-HMsTmLeoYrd7tC8EU-62JWokomkTPh5m_QsHa6bEQrXPcBbGsOZfrfp3QBpOQ6V8lDYWC2Ny8yFuxKU_jBybC-cx3V7AiAxqrGnKoOCZza1snYBnudajVWQfpewRuQrvOk3DKCTJ-b-TuB5D4YljumoRqpFUGHZ3BosJPOIBsO9ST9Mr2RBj0er5s",
+                                                                "name":  "projects/3328138319215835803/files/8655595988265501338"
+                                                            },
+                                             "title":  "请假记录 - 主题更新版",
+                                             "width":  "780"
+                                         }
+               }
+}
