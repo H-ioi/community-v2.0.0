@@ -1,16 +1,16 @@
 <template>
-  <view class="entry-qrcode">
+  <view class="entry-qrcode" :style="frameStyle">
     <image
       v-if="isImageSource"
       class="entry-qrcode__image"
       :src="text"
-      :style="canvasStyle"
+      :style="imageStyle"
       mode="aspectFit" />
     <canvas
       v-else
       :canvas-id="canvasId"
       class="entry-qrcode__canvas"
-      :style="canvasStyle"
+      :style="frameStyle"
       :width="sizePx"
       :height="sizePx" />
   </view>
@@ -38,12 +38,21 @@ function drawEntryQrcode(options: {
     options.canvasId,
     options.componentInstance as Parameters<typeof uni.createCanvasContext>[1]
   )
+  // weapp-qrcode 把模块铺满画布，末行/末列还会溢出约 1px 被裁掉。四周留白静区。
+  const padding = Math.max(8, Math.round(options.sizePx * 0.1))
+  const drawSize = options.sizePx - padding * 2
+  ctx.setFillStyle('#ffffff')
+  ctx.fillRect(0, 0, options.sizePx, options.sizePx)
   drawQrcode({
-    width: options.sizePx,
-    height: options.sizePx,
+    width: drawSize,
+    height: drawSize,
+    x: padding,
+    y: padding,
     canvasId: options.canvasId,
     ctx,
-    text: options.text
+    text: options.text,
+    background: '#ffffff',
+    foreground: '#000000'
   })
 }
 
@@ -66,10 +75,19 @@ const isImageSource = computed(
   () => /^https?:\/\//.test(props.text) || props.text.startsWith('data:image')
 )
 
-const canvasStyle = computed(() => ({
+const frameStyle = computed(() => ({
   width: `${props.sizeRpx}rpx`,
   height: `${props.sizeRpx}rpx`
 }))
+
+const imageStyle = computed(() => {
+  const inset = Math.max(16, Math.round(props.sizeRpx * 0.1))
+  const inner = Math.max(1, props.sizeRpx - inset * 2)
+  return {
+    width: `${inner}rpx`,
+    height: `${inner}rpx`
+  }
+})
 
 function renderQrCode() {
   if (!props.text || isImageSource.value || !instance?.proxy) {
@@ -109,6 +127,7 @@ onMounted(() => {
   display: flex;
   align-items: center;
   justify-content: center;
+  background: #fff;
 
   &__image,
   &__canvas {
